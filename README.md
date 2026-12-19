@@ -1,16 +1,41 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Ayusha Kar's personal portfolio site, built with [React](https://react.dev) and [Vite](https://vite.dev).
 
-Currently, two official plugins are available:
+## Requirements
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [Node.js](https://nodejs.org) 24.x (includes npm)
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git clone https://github.com/ayushakar1/Portfolio.git
+cd Portfolio
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+Then open the URL printed in the terminal, by default <http://localhost:5173>. The page updates automatically as you save changes.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Scripts
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Starts the development server |
+| `npm run build` | Builds the production site into `dist/` |
+| `npm run preview` | Serves the production build locally (run `npm run build` first) |
+| `npm run lint` | Checks the code with Oxlint |
+
+## Project structure
+
+```text
+index.html            HTML entry point
+src/main.jsx          Mounts the React app
+src/data.js           All site text: profile, experience, projects, skills
+src/App.jsx           Page layout and components
+src/graphics/         Interactive canvas graphics, project demos and skill map
+src/App.css           Design tokens and component styles
+src/index.css         Loads the site typeface (Geist)
+vite.config.js        Vite configuration
+old_project_backup/   Previous plain HTML/CSS/JS version, kept for reference
+```
